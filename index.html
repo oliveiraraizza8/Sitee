@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Terras Divididas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://unpkg.com/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="menu-btn" onclick="abrirMenu()">☰</div>
+
+<div id="menu" class="menu">
+  <a href="#" onclick="mostrar('sec1')">📖 História 1 + Quiz</a>
+  <a href="#" onclick="mostrar('sec2')">📖 História 2 + Quiz</a>
+  <a href="#" onclick="mostrar('relatos')">📜 Relatos</a>
+</div>
+
+<div class="container">
+
+<h1>📖 HISTÓRIA EM QUADRINHOS</h1>
+
+<!-- HISTÓRIA 1 -->
+<div id="sec1" class="secao">
+
+<h2>Imperialismo 👑</h2>
+
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide"><img src="cap.jpg"></div>
+    <div class="swiper-slide"><img src="pagina1.png"></div>
+    <div class="swiper-slide"><img src="pagina2.png"></div>
+    <div class="swiper-slide"><img src="pagina3.png"></div>
+    <div class="swiper-slide"><img src="pagina4.png"></div>
+    <div class="swiper-slide"><img src="pagina5.jpg"></div>
+  </div>
+</div>
+
+<div class="quiz">
+<h2>🧠 Quiz Imperialismo</h2>
+
+<p id="pergunta1"></p>
+
+<div class="respostas1">
+  <button onclick="responder1(this)"></button>
+  <button onclick="responder1(this)"></button>
+  <button onclick="responder1(this)"></button>
+</div>
+
+<p id="resultado1"></p>
+<button onclick="proximaPergunta1()" id="btnProx1" style="display:none;">Próxima</button>
+</div>
+
+</div>
+
+<!-- HISTÓRIA 2 -->
+<div id="sec2" class="secao">
+
+<h2>Revolução Industrial ⚙️</h2>
+
+<div class="swiper mySwiper2">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide"><img src="capaa.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag1.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag2.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag3.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag4.jpg"></div>
+  </div>
+</div>
+
+<div class="quiz">
+<h2>🧠 Quiz Revolução Industrial</h2>
+
+<p id="pergunta2"></p>
+
+<div class="respostas2">
+  <button onclick="responder2(this)"></button>
+  <button onclick="responder2(this)"></button>
+  <button onclick="responder2(this)"></button>
+</div>
+
+<p id="resultado2"></p>
+<button onclick="proximaPergunta2()" id="btnProx2" style="display:none;">Próxima</button>
+</div>
+
+</div>
+
+<!-- RELATOS -->
+<<!-- RELATOS -->
+<div id="relatos" class="secao">
+
+<h2>📜 Relatos Históricos</h2>
+
+<!-- RELATO 1 -->
+<div class="relato">
+
+<h3>Relato Histórico do Imperialismo no Congo (1904)</h3>
+
+<p>
+No início do século XX, o diplomata britânico Roger Casement foi enviado ao Congo para investigar denúncias de abusos contra a população africana durante o domínio colonial do rei Leopoldo II da Bélgica. O resultado dessa investigação ficou conhecido como Relatório Casement, publicado em 1904.
+</p>
+
+<p>
+Durante sua investigação, Casement entrevistou moradores locais, missionários e trabalhadores africanos. Muitos relataram que eram obrigados a coletar borracha para os agentes coloniais. Caso não atingissem a quantidade exigida, eram castigados com violência.
+</p>
+
+<p>
+Soldados coloniais recebiam munição e eram obrigados a apresentar mãos cortadas como prova de execução, demonstrando a extrema violência do sistema colonial. Em alguns casos, pessoas eram mortas apenas para justificar o uso da munição.
+</p>
+
+<p>
+Também houve relatos de aldeias destruídas, sequestro de mulheres e comunidades forçadas a abandonar suas plantações. Isso causou fome, doenças e queda populacional no Congo.
+</p>
+
+<p>
+O relatório teve grande repercussão internacional e levou à perda do controle pessoal do rei Leopoldo II sobre o Congo, que passou a ser administrado pelo Estado belga.
+</p>
+
+<h4>📚 Referências</h4>
+<ul>
+  <li><a href="https://en.wikipedia.org/wiki/Casement_Report" target="_blank">Casement Report (Wikipedia)</a></li>
+  <li><a href="https://legalclarity.org/the-casement-report-exposing-congo-free-state-atrocities/" target="_blank">Legal Clarity - Congo Report</a></li>
+</ul>
+
+</div>
+
+<!-- RELATO 2 -->
+<div class="relato">
+
+<h3>Relato de um trabalhador da Revolução Industrial (século XIX)</h3>
+
+<p>
+Durante investigações do Parlamento britânico, trabalhadores foram entrevistados para relatar as condições nas fábricas durante a Revolução Industrial.
+</p>
+
+<p>
+William Cooper relatou que começou a trabalhar aos 10 anos em uma fábrica têxtil em Leeds, Inglaterra. Sua jornada começava às 5h da manhã e terminava às 21h, com apenas uma pequena pausa.
+</p>
+
+<p>
+Ele também relatou que precisava acordar antes das 4h da manhã para chegar à fábrica. O ambiente era cheio de poeira das fibras têxteis, prejudicando a saúde dos trabalhadores.
+</p>
+
+<p>
+Esses relatos mostram que, apesar dos avanços tecnológicos, a Revolução Industrial trouxe condições de trabalho muito difíceis, especialmente para crianças.
+</p>
+
+<h4>📚 Referência</h4>
+<ul>
+  <li><a href="https://studylib.net/doc/14500164/document-packet—%E2%80%9Cthe-industrial-revolution%E2%80%9D-document-1" target="_blank">
+  Industrial Revolution Child Labor Testimony
+  </a></li>
+</ul>
+
+</div>
+
+<!-- CRÉDITOS -->
+<div class="creditos">
+
+<h2>🏫 Escola</h2>
+<p>Colegio Tecnico Mario Barbom</p>
+
+<h2>🎓 Ano</h2>
+<p>2° Série</p>
+
+<h2>👥 Integrantes</h2>
+
+<ul>
+  <li>Bianca Abreu</li>
+  <li>Elloise Santana</li>
+  <li>Iasmin Matos</li>
+  <li>Kevin Pereira</li>
+  <li>Laura Dias</li>
+  <li>Paulo Henrique</li>
+  <li>Raizza Oliveira</li>
+  <li>Vitoria Yasmin</li>
+</ul>
+
+</div>
+
+</div>
+
+<script src="https://unpkg.com/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
